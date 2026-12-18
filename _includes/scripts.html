@@ -1,4 +1,4 @@
 <script src="assets/js/main.min.js"></script>
-
-{% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}
+{% if site.google_analytics_id and site.google_analytics_id != "" %}
+  {% include analytics.html %}
+{% endif %}

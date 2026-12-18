@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
@@ -23,22 +23,15 @@
     gtag('config', 'G-PYVRSFMDRL');
   </script>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
   <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="../assets/js/projects.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
-  <script src="./static/js/script.js"></script>
 
 </head>
 
@@ -115,7 +108,7 @@
               <a href="https://sites.google.com/site/mehrtashharandi/">Mehrtash Harandi</a>,
             </span>
             <span class="author-block">
-              <a href="http://jianfei-cai.github.io/">Jianfei Cai</a>
+              <a href="https://jianfei-cai.github.io/">Jianfei Cai</a>
             </span>
           </div>
 
@@ -135,7 +128,7 @@
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://openreview.net/pdf?id=DCandSZ2F1"
+                <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/ba404795c58d122a4b6fc2672d84d9f3-Abstract-Conference.html"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fas fa-paper-plane"></i>
@@ -144,7 +137,7 @@
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://arxiv.org/pdf/2410.08017"
+                <a href="https://arxiv.org/abs/2410.08017"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="ai ai-arxiv"></i>
@@ -176,7 +169,7 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="./static/images/teaser.png" alt="Teaser image."/>
+      <img decoding="async" src="./static/images/teaser.webp" alt="Teaser image."/>
       <!-- <video id="teaser" autoplay muted loop playsinline height="100%">
         <source src="./static/videos/teaser.mp4"
                 type="video/mp4">
@@ -229,7 +222,7 @@
           Overview of our FCGS method. We customize both <b>M</b>ulti-path <b>E</b>ntropy <b>M</b>odule (<b>MEM</b>) and various <b>context models</b> for the special structure of 3DGS to achieve excellent compression performance.
           <em>Please refer to the paper for more technique details.</em>
         </p>
-        <img src="./static/images/main_method.png"/>
+        <img decoding="async" loading="lazy" src="./static/images/main_method.webp"/>
         <!--/ Interpolating. -->
 
       </div>
@@ -247,15 +240,15 @@
         <p align="left">
           <b>(1) compress 3DGS from optimization</b>; <b>(2) compress 3DGS from generation models</b>; <b>(3) boost pruning-based approaches</b>.
         </p>
-        <img src="./static/images/main_curve.png"/>
+        <img decoding="async" loading="lazy" src="./static/images/main_curve.webp"/>
         <p align="center">
           <b>(1) compress 3DGS from optimization, <em>e.g.</em>, the vanilla 3DGS.<br><br></b>
         </p>
-        <img src="./static/images/main_curve_gene.png"/>
+        <img decoding="async" loading="lazy" src="./static/images/main_curve_gene.webp"/>
         <p align="center">
           <b>(2) compress 3DGS from generation models, <em>e.g.</em>, MVSplat and LGM.<br><br></b>
         </p>
-        <img src="./static/images/supple_boost_mini_trim.png"/>
+        <img decoding="async" loading="lazy" src="./static/images/supple_boost_mini_trim.webp"/>
         <p align="center">
           <b>(3) boost pruning-based approaches, <em>e.g.</em>, Mini-Splatting and Trimming-the-Fat.<br><br></b>
         </p>
@@ -274,7 +267,7 @@
 
         <div class="content has-text-justified">
           <p>
-            <a href="https://arxiv.org/pdf/2104.09125">Progressive Encoding for Neural Optimization</a> introduces an idea similar to our windowed position encoding for coarse-to-fine optimization.
+            <a href="https://arxiv.org/abs/2104.09125">Progressive Encoding for Neural Optimization</a> introduces an idea similar to our windowed position encoding for coarse-to-fine optimization.
           </p>
           <p>
             <a href="https://www.albertpumarola.com/research/D-NeRF/index.html">D-NeRF</a> and <a href="https://gvv.mpi-inf.mpg.de/projects/nonrigid_nerf/">NR-NeRF</a>
@@ -315,10 +308,10 @@
   <div class="container">
     <div class="content has-text-centered">
       <a class="icon-link"
-         href="./static/videos/nerfies_paper.pdf">
+         href="https://arxiv.org/pdf/2410.08017" aria-label="Paper PDF">
         <i class="fas fa-file-pdf"></i>
       </a>
-      <a class="icon-link" href="https://yihangchen-ee.github.io" class="external-link" disabled>
+      <a class="icon-link" href="https://github.com/YihangChen-ee/FCGS" aria-label="GitHub repository">
         <i class="fab fa-github"></i>
       </a>
     </div>
@@ -327,7 +320,7 @@
         <div class="content">
           <p>
             This website is licensed under a <a rel="license"
-                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+                                                href="https://creativecommons.org/licenses/by-sa/4.0/">Creative
             Commons Attribution-ShareAlike 4.0 International License</a>. The website template is based on <a
             href="https://github.com/nerfies/nerfies.github.io">nerfies</a>.
           </p>

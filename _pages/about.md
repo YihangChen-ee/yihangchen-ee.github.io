@@ -8,13 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
 I am a researcher at Alibaba Tongyi Lab. Prior to that, I obtained my Ph.D. degree from **[Shanghai Jiao Tong University](https://www.sjtu.edu.cn)** and **[Monash University](https://www.monash.edu)** in 2026, 
@@ -77,8 +70,10 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 }
 .paper-box[id] { scroll-margin-top: 5rem; }
 .paper-box-text { min-width: 0; overflow-wrap: anywhere; }
-.paper-box-image > div { max-width: 100%; }
-.paper-box .paper-box-image img { width: 90%; height: auto; }
+.paper-box-image > div { width: 100%; max-width: 400px; }
+.paper-box-image .badge { position: static; display: table; margin: 0 0 .45rem; }
+.paper-box-image a { display: block; border: 0; }
+.paper-box .paper-box-image img { display: block; width: 100%; height: auto; }
 @media (max-width: 600px) {
   .logo-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -112,8 +107,8 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 
 # 🔥 News
-- *2026*: &nbsp;🎉 [FeCoSplat](#fecosplat) was accepted to **ICLR 2027**, and [I3DM](#i3dm) was accepted to **AAAI 2027**!
-- *2026*: &nbsp;🎉 PCGS was selected for an oral presentation at AAAI 2026, and our paper on heterogeneous cameras was accepted to NeurIPS 2026.
+- *2027*: &nbsp;🎉🎉 1 ICLR, 1 AAAI are accepted!
+- *2026*: &nbsp;🎉🎉 1 AAAI Oral, 1 NeurIPS are accepted!
 - *2025*: &nbsp;🔥🔥 I will join NVIDIA Research in Santa Clara, CA, as a Research Intern in May 2025! See you there!
 - *2025*: &nbsp;✈️✈️ I will attend ICLR conference in Singapore in April. Looking forward to seeing old/new friends! 
 - *2025*: &nbsp;🎉🎉 1 ICLR, 1 TPAMI is accepted! 
@@ -125,7 +120,23 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 ## 🌍 Image & Video Generation, World Model
 
-<div class='paper-box' id='i3dm'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='https://riga2.github.io/i3dm/imgs/teaser_new.png' alt=""></div></div>
+<div class='paper-box' id='indoormem'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href="images/paper_indoormem_teaser.jpg"><img src="images/paper_indoormem_teaser.jpg" alt="IndoorMem generated interior" width="640" height="369" loading="lazy" decoding="async"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<strong>IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds</strong>
+
+<p style="margin: -1px 0;"><a href="https://riga2.github.io/">Jia Li</a>, <span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://wolfball.github.io/">Han Yan</a>, <a href="https://maxin-cn.github.io/">Xin Ma</a>, <a href="https://github.com/Aixile">Yanghua Jin</a>, <a href="https://jianfei-cai.github.io/">Jianfei Cai</a>, <a href="https://ttwong12.github.io/">Tien-Tsin Wong</a></p>
+
+<em>arXiv preprint, 2026</em>
+
+[**arXiv**](https://arxiv.org/abs/2611.35610) &middot; [**Project**](https://riga2.github.io/indoormem/) &middot; [**GitHub**](https://github.com/Riga2/IndoorMem)
+
+- **IndoorMem uses a coarse floorplan to retrieve views of previously visited rooms and guide video generation in unseen areas.**
+
+</div>
+</div>
+
+<div class='paper-box' id='i3dm'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><a href="images/paper_i3dm_teaser.png"><img src="images/paper_i3dm_teaser.webp" alt="I3DM overview" width="960" height="338" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>I3DM: Implicit 3D-aware Memory Retrieval and Injection for Consistent Video Scene Generation</strong>
@@ -142,13 +153,15 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/paper_Feedforward_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><a href="images/paper_Feedforward_teaser.png"><img src="images/paper_Feedforward_teaser.webp" alt="Heterogeneous camera view synthesis overview" width="960" height="538" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>Feedforward Novel View Synthesis for Heterogeneous Cameras</strong>
 
 <p style="margin: -1px 0;">Meng Wei, <a href="https://chengzhag.github.io/" target="_blank">Cheng Zhang</a>, <a href="https://leeby68.github.io/" target="_blank">Boying Li</a>, <span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://personal.ntu.edu.sg/asjmzheng/" target="_blank">Jianmin Zheng</a>, <a href="https://research.monash.edu/en/persons/hamid-rezatofighi/" target="_blank">Hamid Rezatofighi</a>, <a href="https://jianfei-cai.github.io/" target="_blank">Jianfei Cai</a></p>
 <em>Neural Information Processing Systems (<b>NeurIPS</b>), 2026</em>
+
+[**arXiv**](https://arxiv.org/abs/2610.03522)
 
 - **A unified feedforward novel view synthesis framework for heterogeneous cameras, including perspective, fisheye, and panoramic projections.**
 - **Local raymaps and projection-aware 2D RoPE improve mixed-camera synthesis and enable zero-shot generalization to panoramic views.**
@@ -158,7 +171,7 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 ## 📦 3D Representation & Compression
 
-<div class='paper-box' id='fecosplat'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='https://arxiv.org/html/2609.33330v1/pipeline.png' alt="FeCoSplat compression pipeline"></div></div>
+<div class='paper-box' id='fecosplat'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><a href="images/paper_fecosplat_teaser.png"><img src="images/paper_fecosplat_teaser.webp" alt="FeCoSplat overview" width="960" height="340" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>FeCoSplat: Feedback-Guided Compression for Feed-Forward 3D Gaussian Splatting</strong>
@@ -167,90 +180,90 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 <em>International Conference on Learning Representations (<b>ICLR</b>), 2027</em>
 
-[**arXiv**](https://arxiv.org/pdf/2609.33330)
+[**arXiv**](https://arxiv.org/abs/2609.33330)
 - **FeCoSplat compresses intermediate features of feed-forward 3DGS through a feedback-guided two-stage framework.**
 - **It improves rate–distortion performance, especially at low bitrates, with only 3.45M parameters for receiver-side Gaussian reconstruction.**
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026, Oral</div><img src='images/paper_pcgs_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026, Oral</div><a href="images/paper_pcgs_teaser.png"><img src="images/paper_pcgs_teaser.webp" alt="PCGS overview" width="960" height="643" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>PCGS: Progressive Compression of 3D Gaussian Splatting</strong>
 
-<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>*, <a href="https://scholar.google.com/citations?user=fAIEYrEAAAAJ&hl=zh-CN&oi=ao" target="_blank">Mengyao Li</a>*, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="http://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
+<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>*, <a href="https://scholar.google.com/citations?user=fAIEYrEAAAAJ&hl=zh-CN&oi=ao" target="_blank">Mengyao Li</a>*, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="https://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
 
 <em>The 40th Annual AAAI Conference on Artificial Intelligence (<b>AAAI</b>), <b><span style="color:#e74c3c">Oral Presentation</span></b>, 2026</em>
 
-[**arXiv**](https://arxiv.org/pdf/2503.08511) &middot; [**Project**](https://yihangchen-ee.github.io/project_pcgs/) &middot; [**GitHub**](https://github.com/YihangChen-ee/PCGS)
+[**arXiv**](https://arxiv.org/abs/2503.08511) &middot; [**Project**](https://yihangchen-ee.github.io/project_pcgs/) &middot; [**GitHub**](https://github.com/YihangChen-ee/PCGS)
 - **PCGS provides a progressive compression solution for on-demand applications.** 
 - **It enables reuse of existing bitstreams for enhanced fidelity when dynamic bandwidth or diversion storage occurs.** 
 </div>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI</div><img src='images/paper_hac++_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2025</div><a href="images/paper_hac++_teaser.png"><img src="images/paper_hac++_teaser.webp" alt="HAC++ overview" width="960" height="602" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>HAC++: Towards 100X Compression of 3D Gaussian Splatting</strong>
 
-<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="http://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
+<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="https://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
 
-<em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>)</em>
+<em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>), 2025</em>
 
-[**arXiv**](https://arxiv.org/pdf/2501.12255) &middot; [**Project**](https://yihangchen-ee.github.io/project_hac++/) &middot; [**GitHub**](https://github.com/YihangChen-ee/HAC-plus)
+[**arXiv**](https://arxiv.org/abs/2501.12255) &middot; [**Project**](https://yihangchen-ee.github.io/project_hac++/) &middot; [**GitHub**](https://github.com/YihangChen-ee/HAC-plus)
 - **HAC++ is an enhanced compression method over HAC!** 
 </div>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/paper_fcgs_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><a href="images/paper_fcgs_teaser.png"><img src="images/paper_fcgs_teaser.webp" alt="FCGS overview" width="960" height="585" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>Fast Feedforward 3D Gaussian Splatting Compression</strong>
 
-<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://scholar.google.com/citations?user=fAIEYrEAAAAJ&hl=zh-CN&oi=ao" target="_blank">Mengyao Li</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="http://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
+<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://scholar.google.com/citations?user=fAIEYrEAAAAJ&hl=zh-CN&oi=ao" target="_blank">Mengyao Li</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="https://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
 
 <em>International Conference on Learning Representations (<b>ICLR</b>), 2025</em>
 
-[**Paper**](https://openreview.net/pdf?id=DCandSZ2F1) &middot; [**arXiv**](https://arxiv.org/pdf/2410.08017) &middot; [**Project**](https://yihangchen-ee.github.io/project_fcgs/) &middot; [**GitHub**](https://github.com/YihangChen-ee/FCGS)
+[**Paper**](https://proceedings.iclr.cc/paper_files/paper/2025/hash/ba404795c58d122a4b6fc2672d84d9f3-Abstract-Conference.html) &middot; [**arXiv**](https://arxiv.org/abs/2410.08017) &middot; [**Project**](https://yihangchen-ee.github.io/project_fcgs/) &middot; [**GitHub**](https://github.com/YihangChen-ee/FCGS)
 - **Compress existing 3DGS rapidly in seconds without per-scene optimization!** 
 </div>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><img src='images/paper_hac_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2024</div><a href="images/paper_hac_teaser.png"><img src="images/paper_hac_teaser.webp" alt="HAC overview" width="960" height="579" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>HAC: Hash-grid Assisted Context for 3D Gaussian Splatting Compression</strong>
 
-<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="http://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
+<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://weiyaolin.github.io" target="_blank">Weiyao Lin</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="https://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
 
 <em>European Conference on Computer Vision (<b>ECCV</b>), 2024</em>
 
-[**Paper**](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01178.pdf) &middot; [**arXiv**](https://arxiv.org/pdf/2403.14530) &middot; [**Project**](https://yihangchen-ee.github.io/project_hac/) &middot; [**GitHub**](https://github.com/YihangChen-ee/HAC)
+[**Paper**](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01178.pdf) &middot; [**arXiv**](https://arxiv.org/abs/2403.14530) &middot; [**Project**](https://yihangchen-ee.github.io/project_hac/) &middot; [**GitHub**](https://github.com/YihangChen-ee/HAC)
 - **Compress 3D Gaussian Splatting for 75X without fidelity drop!** 
 </div>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/paper_cnc_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><a href="images/paper_cnc_teaser.png"><img src="images/paper_cnc_teaser.webp" alt="Instant-NGP compression overview" width="960" height="577" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>How Far Can We Compress Instant-NGP-Based NeRF?</strong>
 
-<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="http://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
+<p style="margin: -1px 0;"><span style="font-weight: bold;"><u>Yihang Chen</u></span>, <a href="https://qianyiwu.github.io" target="_blank">Qianyi Wu</a>, <a href="https://sites.google.com/site/mehrtashharandi/" target="_blank">Mehrtash Harandi</a>, <a href="https://jianfei-cai.github.io" target="_blank">Jianfei Cai</a></p>
 
 <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2024</em>
 
-[**Paper**](https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_How_Far_Can_We_Compress_Instant-NGP-Based_NeRF_CVPR_2024_paper.pdf) &middot; [**arXiv**](https://arxiv.org/pdf/2406.04101) &middot; [**Project**](https://yihangchen-ee.github.io/project_cnc/) &middot; [**GitHub**](https://github.com/YihangChen-ee/CNC)
+[**Paper**](https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_How_Far_Can_We_Compress_Instant-NGP-Based_NeRF_CVPR_2024_paper.pdf) &middot; [**arXiv**](https://arxiv.org/abs/2406.04101) &middot; [**Project**](https://yihangchen-ee.github.io/project_cnc/) &middot; [**GitHub**](https://github.com/YihangChen-ee/CNC)
 - **Significant compression ratio of 100X based on Instant-NGP!** 
 </div>
 </div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM TOMM 2024</div><img src='images/paper_shizhan_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM TOMM 2024</div><a href="images/paper_shizhan_teaser.png"><img src="images/paper_shizhan_teaser.webp" alt="Joint visual and semantic compression overview" width="960" height="422" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>A Unified Framework for Jointly Compressing Visual and Semantic Data</strong>
@@ -259,13 +272,13 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 <em>ACM Transactions on Multimedia Computing, Communications, and Applications (<b>ACM TOMM</b>), 2024</em>
 
-[**Paper**](https://dl.acm.org/doi/full/10.1145/3654800)
+[**Paper**](https://doi.org/10.1145/3654800)
 </div>
 </div>
 
 ## 🧭 Other Fields
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NIPS 2024, Spotlight</div><img src='images/paper_mecd_teaser.png' alt=""></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024, Spotlight</div><a href="images/paper_mecd_teaser.png"><img src="images/paper_mecd_teaser.webp" alt="MECD overview" width="960" height="429" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>MECD: Unlocking Multi-Event Causal Discovery in Video Reasoning</strong>
@@ -274,7 +287,7 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 <em>Neural Information Processing Systems (<b>NeurIPS</b>), <b><span style="color:#e74c3c">Spotlight</span></b>, 2024</em>
 
-[**arXiv**](https://arxiv.org/pdf/2409.17647) &middot; [**GitHub**](https://github.com/tychen-SJTU/MECD-Benchmark)
+[**arXiv**](https://arxiv.org/abs/2409.17647) &middot; [**GitHub**](https://github.com/tychen-SJTU/MECD-Benchmark)
 </div>
 </div>
 

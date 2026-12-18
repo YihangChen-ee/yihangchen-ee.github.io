@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
@@ -23,22 +23,15 @@
     gtag('config', 'G-PYVRSFMDRL');
   </script>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
   <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="../assets/js/projects.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
-  <script src="./static/js/script.js"></script>
 
 </head>
 
@@ -113,7 +106,7 @@
               <a href="https://sites.google.com/site/mehrtashharandi/">Mehrtash Harandi</a>,
             </span>
             <span class="author-block">
-              <a href="http://jianfei-cai.github.io/">Jianfei Cai</a>
+              <a href="https://jianfei-cai.github.io/">Jianfei Cai</a>
             </span>
           </div>
 
@@ -126,7 +119,7 @@
               <!-- PDF Link. -->
               <!--
               <span class="link-block">
-                <a href="https://arxiv.org/pdf/xxxx.xxxxx.pdf"
+                <a href="https://arxiv.org/abs/xxxx.xxxxx.pdf"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fas fa-file-pdf"></i>
@@ -145,7 +138,7 @@
                 </a>
               </span>
               <span class="link-block">
-                <a href="https://arxiv.org/pdf/2403.14530"
+                <a href="https://arxiv.org/abs/2403.14530"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="ai ai-arxiv"></i>
@@ -186,7 +179,7 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="./static/images/teaser.png" alt="Teaser image."/>
+      <img decoding="async" src="./static/images/teaser.webp" alt="Teaser image."/>
       <!-- <video id="teaser" autoplay muted loop playsinline height="100%">
         <source src="./static/videos/teaser.mp4"
                 type="video/mp4">
@@ -238,7 +231,7 @@
           Middle: Our HAC framework jointly learns structured compact hash grid (binarized for each parameter) that can be queried at any anchor location to obtain the interpolated hash feature
           and use it for context modeling of anchor attributes. Please refer to the paper for more details.
         </p>
-        <img src="./static/images/main_method.png"/>
+        <img decoding="async" loading="lazy" src="./static/images/main_method.webp"/>
         <!--/ Interpolating. -->
 
       </div>
@@ -249,8 +242,8 @@
     <div class="columns is-centered">
       <div class="column is-full-width"  align="center">
         <h2 class="title is-3">Main Performance</h2>
-        <img src="./static/images/qualititave_curve.png"/>
-        <img src="./static/images/quantitative_table.png"/>
+        <img decoding="async" loading="lazy" src="./static/images/qualititave_curve.webp"/>
+        <img decoding="async" loading="lazy" src="./static/images/quantitative_table.webp"/>
         <!--/ Interpolating. -->
 
       </div>
@@ -266,7 +259,7 @@
 
         <div class="content has-text-justified">
           <p>
-            <a href="https://arxiv.org/pdf/2104.09125">Progressive Encoding for Neural Optimization</a> introduces an idea similar to our windowed position encoding for coarse-to-fine optimization.
+            <a href="https://arxiv.org/abs/2104.09125">Progressive Encoding for Neural Optimization</a> introduces an idea similar to our windowed position encoding for coarse-to-fine optimization.
           </p>
           <p>
             <a href="https://www.albertpumarola.com/research/D-NeRF/index.html">D-NeRF</a> and <a href="https://gvv.mpi-inf.mpg.de/projects/nonrigid_nerf/">NR-NeRF</a>
@@ -420,21 +413,7 @@
     </div>
   </section>
 
-<script>
-  new BeforeAfter({
-    id: '#example1'
-  });
-  new BeforeAfter({
-    id: '#example2'
-  });
-  new BeforeAfter({
-    id: '#example4'
-  });
-  new BeforeAfter({
-    id: '#example5'
-  });
 
-</script>
 
 
 <section class="section" id="BibTeX">
@@ -456,10 +435,10 @@
   <div class="container">
     <div class="content has-text-centered">
       <a class="icon-link"
-         href="./static/videos/nerfies_paper.pdf">
+         href="https://arxiv.org/pdf/2403.14530" aria-label="Paper PDF">
         <i class="fas fa-file-pdf"></i>
       </a>
-      <a class="icon-link" href="https://yihangchen-ee.github.io" class="external-link" disabled>
+      <a class="icon-link" href="https://github.com/YihangChen-ee/HAC" aria-label="GitHub repository">
         <i class="fab fa-github"></i>
       </a>
     </div>
@@ -468,7 +447,7 @@
         <div class="content">
           <p>
             This website is licensed under a <a rel="license"
-                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+                                                href="https://creativecommons.org/licenses/by-sa/4.0/">Creative
             Commons Attribution-ShareAlike 4.0 International License</a>. The website template is based on <a
             href="https://github.com/nerfies/nerfies.github.io">nerfies</a>.
           </p>
