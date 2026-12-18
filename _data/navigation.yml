@@ -7,10 +7,10 @@ main:
     url: "/#-news"
 
   - title: "Selected Projects"
-    url: "/#-selected-projects"
+    url: "/#selected-projects"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#education"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "https://scholar.google.com/citations?user=05KWkUAAAAAJ&hl=en"
