@@ -107,7 +107,7 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 
 
 # 🔥 News
-- *2027*: &nbsp;🎉🎉 1 ICLR, 1 AAAI are accepted!
+- *2027*: &nbsp;🎉🎉 1 ICLR, 1 AAAI Oral are accepted!
 - *2026*: &nbsp;🎉🎉 1 AAAI Oral, 1 NeurIPS are accepted!
 - *2025*: &nbsp;🔥🔥 I will join NVIDIA Research in Santa Clara, CA, as a Research Intern in May 2025! See you there!
 - *2025*: &nbsp;✈️✈️ I will attend ICLR conference in Singapore in April. Looking forward to seeing old/new friends! 
@@ -136,14 +136,14 @@ If you are interested in my work, please contact me via *<yhchendut@gmail.com>*.
 </div>
 </div>
 
-<div class='paper-box' id='i3dm'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><a href="images/paper_i3dm_teaser.png"><img src="images/paper_i3dm_teaser.webp" alt="I3DM overview" width="960" height="338" loading="lazy" decoding="async"></a></div></div>
+<div class='paper-box' id='i3dm'><div class='paper-box-image'><div><div class="badge">AAAI 2027, Oral</div><a href="images/paper_i3dm_teaser.png"><img src="images/paper_i3dm_teaser.webp" alt="I3DM overview" width="960" height="338" loading="lazy" decoding="async"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 <strong>I3DM: Implicit 3D-aware Memory Retrieval and Injection for Consistent Video Scene Generation</strong>
 
 <p style="margin: -1px 0;"><a href="https://riga2.github.io/" target="_blank">Jia Li</a>, <a href="https://wolfball.github.io/" target="_blank">Han Yan</a>, <span style="font-weight: bold;"><u>Yihang Chen</u></span>, Siqi Li, <a href="https://xbsong.github.io/" target="_blank">Xibin Song</a>, <a href="https://1fwang.github.io/" target="_blank">Yifu Wang</a>, <a href="https://jianfei-cai.github.io/" target="_blank">Jianfei Cai</a>, <a href="https://ttwong12.github.io/" target="_blank">Tien-Tsin Wong</a>, <a href="https://github.com/panji530" target="_blank">Pan Ji</a></p>
 
-<em>AAAI Conference on Artificial Intelligence (<b>AAAI</b>), 2027</em>
+<em>The 41st Annual AAAI Conference on Artificial Intelligence (<b>AAAI</b>), <b><span style="color:#e74c3c">Oral Presentation</span></b>, 2027</em>
 
 [**arXiv**](https://arxiv.org/abs/2603.23413) &middot; [**Project**](https://riga2.github.io/i3dm/) &middot; [**GitHub**](https://github.com/Riga2/I3DM)
 
